@@ -1,0 +1,24 @@
+{
+  "name": "cafe-origen-analitica",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/david6661ch/cafe-origen-analitica#readme",
+  "bugs": {
+    "url": "https://github.com/david6661ch/cafe-origen-analitica/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/david6661ch/cafe-origen-analitica.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "explore": "node src/explorar.js",
+    "review": "node exploracion/repaso.js",
+    "analitica": "node src/analitica.js"
+  },
+  "keywords": []
+}
