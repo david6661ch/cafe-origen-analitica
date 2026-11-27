@@ -10,7 +10,7 @@ let pares = []
 let impares = []
 let sumaPares = 0
 let sumaImpares = 0 
- 
+
 for (const numero of numeros1){
     if (numero%2===0){
         pares.push(numero)
